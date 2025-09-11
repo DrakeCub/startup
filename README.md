@@ -30,7 +30,7 @@ Do you like getting parking tickets? IF not, maybe you like parking your car 30 
 
 ### Design
 
-![Rough Sketch of the parkshark.com](https://github.com/DrakeCub/startup/20250910_194138.jpg?raw=true)
+![Rough Sketch of the parkshark.com](https://github.com/DrakeCub/startup/blob/main/20250910_194138.jpg?raw=true)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
